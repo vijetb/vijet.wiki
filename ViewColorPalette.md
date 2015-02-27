@@ -1,0 +1,2 @@
+#Introduction
+This is an android-library project that assists the developers to design their UI by providing a simple and efficient way to design a screen in terms of <i><b>Colouring of Views</b></i> on the Android UI component. 
