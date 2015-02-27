@@ -7,7 +7,7 @@ While designing the screens for Android UI components such as Activities/ Fragme
 This library provides flexibility for the developers to develop flash there code only once and can be tested to design the views quickly and efficiently.
 
 # Configuring the Application to use the Library 
-To use this library, follow the steps:</n>
+To use this library, follow the steps:<\n>
 Clone the repository and checkout the project. 
 ```
 git clone https://github.com/vijetb/vijet.git
