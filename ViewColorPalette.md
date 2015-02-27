@@ -5,3 +5,9 @@ This is an android-library project that assists the developers to design their U
 While designing the screens for Android UI components such as Activities/ Fragments etc. Its very tedious and a difficult task to colour the views or widgets to design the screen. Often we need to ballpark the colour of the view and flash and check. This trail and error method is time consuming!
 
 This library provides flexibility for the developers to develop flash there code only once and can be tested to design the views quickly and efficiently.
+
+#Library Usage
+To use this library, follow the steps:
+1. Clone the repository and checkout the project.
+
+git clone https://github.com/vijetb/vijet.git
