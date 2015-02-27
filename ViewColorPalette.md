@@ -8,6 +8,8 @@ This library provides flexibility for the developers to develop flash there code
 
 #Library Usage
 To use this library, follow the steps:
-1. Clone the repository and checkout the project.
-
+1. Clone the repository and checkout the project. 
+```
 git clone https://github.com/vijetb/vijet.git
+```
+   
