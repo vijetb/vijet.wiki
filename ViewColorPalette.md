@@ -7,9 +7,19 @@ While designing the screens for Android UI components such as Activities/ Fragme
 This library provides flexibility for the developers to develop flash there code only once and can be tested to design the views quickly and efficiently.
 
 #Library Usage
-To use this library, follow the steps:
-1. Clone the repository and checkout the project. 
+To use this library, follow the steps:</n>
+Clone the repository and checkout the project. 
 ```
 git clone https://github.com/vijetb/vijet.git
 ```
-   
+On Android Studio
+
+1. Copy the folder named _**viewcolorpalette**_ into your project
+2. Modify your build.gradle to include this library project under dependencies
+```groovy
+dependencies {
+    ...
+    ...
+    compile project(':viewcolorpalette');
+}
+```
