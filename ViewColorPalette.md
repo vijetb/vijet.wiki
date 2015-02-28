@@ -14,7 +14,7 @@ The following tables summarizes the apis that can be used
 
 | Methods                                         | Definition                                  |
 | ----------------------------------------------- |:-------------------------------------------:|
-| setColorRange(int startColor, int endColor)     | Defines a range of values for the views whose background will be changed. Its better to give the values in hexadecimal values. The available range is (0x000000 - 0xffffff). If no values are specified then the default range is (0x000000 - 0xffffff). Throws _InvalidColorCodeException_ if the value of one of them is negative or more than 0xffffff|
+| setColorRange(int startColor, int endColor)     | Defines a range of values for the views whose background will be changed. Its better to give the values in hexadecimal values. The available range is (0x000000 - 0xffffff). If no values are specified then the default range is (0x000000 - 0xffffff). Throws _InvalidColorCodeException_ if the value of one of them is negative or more than 0xffffff || align="right" |
 |   resetColor()            | Defines a range of values that is used to change the color of the view.|
 |   setViewForColoring(View coloringView)           | Defines a range of values that is used to change the color of the view.|
 | setViewForColoring(View coloringView, int startColor, int endColor)              | Defines a range of values that is used to change the color of the view.|
