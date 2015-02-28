@@ -6,6 +6,8 @@ While designing the screens for Android UI components such as Activities/ Fragme
 
 This library provides flexibility for the developers to develop flash there code only once and can be tested to design the views quickly and efficiently.
 
+> Its my personal Experience its really important to design the screens once the business logic is being developed in parallel. We need to get the look and feel of the screens that is being developed so that it adds value to the application
+
 # Configuring the Application to use the Library 
 To use this library, follow the steps:<\n>
 Clone the repository and checkout the project. 
