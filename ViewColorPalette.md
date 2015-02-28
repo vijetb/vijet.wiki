@@ -57,10 +57,42 @@ Note:
 ## Steps to use the library
 
 1. Create an instance of ViewColorPalette class.
+```java
+{
+    ViewColorPalette colorPalette = new ViewColorPalette();
+}
+```
 2. (Optional)Define the range for the color to be used for the view.
+```java
+{
+    colorPalette.setColorRange(0xff0000, 0xffffff);
+}
+```
 3. Set the view whose color needs to be tested and designed.
+```java
+{
+  ...
+     coloringView = findViewById(R.id.coloringView); // the view that will be tested for different color.
+     colorPalette.setViewForColoring(coloringView);
+  ...
+}
+```
 4. (Optional) Set action view.
+```java
+{
+  ...
+      colorPalette.setActionView(parentLayout);// parentLayout can be any view
+  ...
+}
+```
 5. (Optional) Set the TextView to know the coloring.
+```java
+{
+  ...
+       colorPalette.setColorValueText(mTextView);// textview that displays the value of the current color
+  ...
+}
+```
 6. Build your  app and tap on the action view if set or on the coloring view.
 
 #Feedback
