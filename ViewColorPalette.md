@@ -110,6 +110,7 @@ Note:
         colorPalette.setColorValueText(mTextView);
         ... 
         ...
+       // thats it, build your app! And click on the actionView and set the color
 }
 ```
 
