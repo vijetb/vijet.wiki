@@ -10,16 +10,59 @@ This library provides flexibility for the developers to develop flash there code
 
 # API
 
-The following tables summarizes the apis that can be used
+The following tables summarises the apis that can be used
+ 
+**public void setColorRange(int startColor, int endColor)**
+Defines the range of values for the views whose background needs to be tested. Better to give the values in terms of Hex values as it will be in sync with the value of the colors in Android world. The possible range of values (0x000000 - 0xffffff). Throws InvalidColorCodeException if the values are negative or beyond the accepted range.
 
-| Methods                                         | Definition                                  |
-| ----------------------------------------------- |:-------------------------------------------:|
-|setColorRange(int startColor, int endColor)     | Defines a range of values for the views whose background will be changed.|
-|resetColor()            | Resets the values of the colors|
-|setViewForColoring(View coloringView)           | Sets the View for Coloring|
-|setViewForColoring(View coloringView, int startColor, int endColor)              | Set the view for Coloring along with the color range|
-|setActionView(View actionView)            | View that is used change the color of the Coloring view upon click|
-|void setColorValueText(TextView colorValueTextView)           | TextView that shows the current color applied to the coloring view|
+Setting the color range is optional! If the color range is not set, by default it is set as (0x000000 - 0xffffff).
+ 
+For Example:
+
+```java
+     colorPalette.setColorRange(0xff0000, 0xffffff);
+     colorPalette.setColorRange(0xc3c3c2, 0x1c34c3);
+     colorPalette.setColorRange(0x746464, 0xccccaa);
+```
+**public void resetColor();**
+Method reset the color on the coloring view. The color value of the coloring view is set to the values that is set in the setColorRange(..) or setViewForColoring(View coloringView, int startColor, int endColor) if set or are called to the default range values.
+
+For Example:
+```java
+     colorPalette.resetColor();
+```
+
+**setViewForColoring(View coloringView)**
+Method sets the coloring view whose background color will be changed. Throws a InvalidViewException if the view is null.
+
+For Example:
+```java
+     colorPalette.setViewForColoring(coloringView); // coloring view can be any view
+```
+
+**void setViewForColoring(View coloringView, int startColor, int endColor)  **
+Method that sets the view and range of the colors. Throws InvalidViewException if coloringView is null, InvalidColorCodeException if the color value is negative or above the accepted range.
+
+For Example:
+```java
+     colorPalette.setViewForColoring(coloringView, #564543, #ff0000); // coloring view can be any view
+```
+
+**void setActionView(View actionView) **
+Sets the ActionView for the coloringView. This is optional. If the action view is set, then for each click on the actionView, the color of the coloring will be changed. If not set, by default, the action view is set on the coloringview itself (i,e if the actionView is not set then just click on the coloringView and the color will change by itself)
+
+For Example:
+```java
+     colorPalette.setActionView(btnView); // action view for the coloring view
+```
+
+**void setColorValueText(TextView colorValueTextView) **
+Sets the textview to display the value of the current color on the coloring view. Throws InvalidViewException if colorValueTextView is null.
+
+For Example:
+```java
+     colorPalette.setColorValueText(mTextviewColorValue); // TextView that is displays the value of the current color
+```
  
 # Configuring the Application to use the Library 
 To use this library, follow the steps:<\n>
