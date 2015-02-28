@@ -95,5 +95,23 @@ Note:
 ```
 6. Build your  app and tap on the action view if set or on the coloring view.
 
+```java
+{
+        ...
+        ...
+        parentLayout = (RelativeLayout)findViewById(R.id.parentView);
+        view = findViewById(R.id.coloringView);
+        mTextView = (TextView) findViewById(R.id.colorValue);
+
+        colorPalette = new ViewColorPalette();
+        colorPalette.setColorRange(0xff0000, 0xffffff);
+        colorPalette.setViewForColoring(view);
+        colorPalette.setActionView(parentLayout);
+        colorPalette.setColorValueText(mTextView);
+        ... 
+        ...
+}
+```
+
 #Feedback
 Please feel free to leave your feedback, that encourages me to work further.
