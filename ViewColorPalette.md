@@ -12,8 +12,13 @@ This library provides flexibility for the developers to develop flash there code
 
 The following tables summarizes the apis that can be used
 
-| Methods       | usage           | Comments            |
-| ------------- |:---------------:| -------------------:|
+| Methods       | Definition           |
+| ------------- |:--------------------:|
+|               | Defines a range of values that is used to change the color of the view.|
+|               | Defines a range of values that is used to change the color of the view.|
+|               | Defines a range of values that is used to change the color of the view.|
+|               | Defines a range of values that is used to change the color of the view.|
+|               | Defines a range of values that is used to change the color of the view.|
  
 # Configuring the Application to use the Library 
 To use this library, follow the steps:<\n>
