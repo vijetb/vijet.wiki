@@ -8,6 +8,12 @@ This library provides flexibility for the developers to develop flash there code
 
 > Its my personal Experience its really important to design the screens once the business logic is being developed in parallel. We need to get the look and feel of the screens that is being developed so that it adds value to the application
 
+# API
+
+The following tables summarizes the apis that can be used
+| Methods       | usage           | Comments            |
+| ------------- |:---------------:| -------------------:|
+ 
 # Configuring the Application to use the Library 
 To use this library, follow the steps:<\n>
 Clone the repository and checkout the project. 
@@ -39,3 +45,8 @@ This library helps the designers to choose a range of colors for the views/ widg
 Note: 
 * Request the developers not to worry about the business logic. It just gives how the application looks!
 * **This library should only be included during the development, once the colors are finalized just remove the library and build your application.**
+
+## Steps to use the library
+
+1. Create an instance of ViewColorPalette class.
+2. (Optional)Setup the color range for the view to be change its color. This range defines the 
