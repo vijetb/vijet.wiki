@@ -26,3 +26,16 @@ dependencies {
 }
 ```
 3. Clean Build and Sync your projects
+
+# Usage of the library
+
+**> This library just shows how does the your application look when a particular view/ widgets/ layouts has been given that particular color.**
+
+Any application should have a simple and catchy GUI to be successful and designing it is as important as writing the algorithm for it or the business logic. So in my view, the development team should take of business logic development, while the design team should be involved in making the efficient and simple GUI.
+
+This library helps the designers to choose a range of colors for the views/ widgets/ layouts and change them on the fly and get the look and feel of the application.
+
+
+Note: 
+* Request the developers not to worry about the business logic. It just gives how the application looks!
+* **This library should only be included during the development, once the colors are finalized just remove the library and build your application.**
