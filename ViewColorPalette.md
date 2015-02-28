@@ -12,8 +12,8 @@ This library provides flexibility for the developers to develop flash there code
 
 The following tables summarizes the apis that can be used
 
-| Methods       | Definition           |
-| ------------- |:--------------------:|
+| Methods                                         | Definition           |
+| ----------------------------------------------- |:--------------------:|
 |  setColorRange(int startColor, int endColor)    | Defines a range of values for the views whose background will be changed. Its better to give the values in hexadecimal values. The available range is (0x000000 - 0xffffff). If no values are specified then the default range is (0x000000 - 0xffffff). Throws _InvalidColorCodeException_ if the value of one of them is negative or more than 0xffffff|
 |               | Defines a range of values that is used to change the color of the view.|
 |               | Defines a range of values that is used to change the color of the view.|
