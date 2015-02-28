@@ -29,7 +29,7 @@ dependencies {
 
 # Usage of the library
 
-**> This library just shows how does the your application look when a particular view/ widgets/ layouts has been given that particular color.**
+> **This library just shows how does the your application look when a particular view/ widgets/ layouts has been given that particular color**
 
 Any application should have a simple and catchy GUI to be successful and designing it is as important as writing the algorithm for it or the business logic. So in my view, the development team should take of business logic development, while the design team should be involved in making the efficient and simple GUI.
 
