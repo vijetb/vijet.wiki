@@ -14,12 +14,12 @@ The following tables summarizes the apis that can be used
 
 | Methods                                         | Definition                                  |
 | ----------------------------------------------- |:-------------------------------------------:|
-| setColorRange(int startColor, int endColor)     | Defines a range of values for the views whose background will be changed.|
-|   resetColor()            | Resets the values of the colors|
-|   setViewForColoring(View coloringView)           | Sets the View for Coloring|
-| setViewForColoring(View coloringView, int startColor, int endColor)              | Set the view for Coloring along with the color range|
-|   setActionView(View actionView)            | View that is used change the color of the Coloring view upon click|
-|   public void setColorValueText(TextView colorValueTextView)           | TextView that shows the current color applied to the coloring view|
+|setColorRange(int startColor, int endColor)     | Defines a range of values for the views whose background will be changed.|
+|resetColor()            | Resets the values of the colors|
+|setViewForColoring(View coloringView)           | Sets the View for Coloring|
+|setViewForColoring(View coloringView, int startColor, int endColor)              | Set the view for Coloring along with the color range|
+|setActionView(View actionView)            | View that is used change the color of the Coloring view upon click|
+|void setColorValueText(TextView colorValueTextView)           | TextView that shows the current color applied to the coloring view|
  
 # Configuring the Application to use the Library 
 To use this library, follow the steps:<\n>
