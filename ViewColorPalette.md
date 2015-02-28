@@ -59,4 +59,9 @@ Note:
 1. Create an instance of ViewColorPalette class.
 2. (Optional)Define the range for the color to be used for the view.
 3. Set the view whose color needs to be tested and designed.
-4. (Optional) 
+4. (Optional) Set action view.
+5. (Optional) Set the TextView to know the coloring.
+6. Build your  app and tap on the action view if set or on the coloring view.
+
+#Feedback
+Please feel free to leave your feedback, that encourages me to work further.
