@@ -14,7 +14,9 @@ The following tables summarizes the apis that can be used
 
 | Methods       | Definition           |
 | ------------- |:--------------------:|
-|               | Defines a range of values that is used to change the color of the view.|
+|  setColorRange(int startColor, int endColor)    | Defines a range of values for the views whose background will be changed. Its better to give the values in hexadecimal values. 
+The available range is (0x000000 - 0xffffff). If no values are specified then the default range is (0x000000 - 0xffffff). 
+Throws _InvalidColorCodeException_ if the value of one of them is negative or more than 0xffffff|
 |               | Defines a range of values that is used to change the color of the view.|
 |               | Defines a range of values that is used to change the color of the view.|
 |               | Defines a range of values that is used to change the color of the view.|
@@ -51,8 +53,11 @@ This library helps the designers to choose a range of colors for the views/ widg
 Note: 
 * Request the developers not to worry about the business logic. It just gives how the application looks!
 * **This library should only be included during the development, once the colors are finalized just remove the library and build your application.**
+* Only one view can be used this version of the library.(May be adapted to increase it further)
 
 ## Steps to use the library
 
 1. Create an instance of ViewColorPalette class.
-2. (Optional)Setup the color range for the view to be change its color. This range defines the 
+2. (Optional)Define the range for the color to be used for the view.
+3. Set the view whose color needs to be tested and designed.
+4. (Optional) 
