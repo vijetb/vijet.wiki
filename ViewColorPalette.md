@@ -21,9 +21,9 @@ Setting the color range is optional! If the color range is not set, by default i
 For Example:
 
 ```java
-     colorPalette.setColorRange(0xff0000, 0xffffff);
-     colorPalette.setColorRange(0xc3c3c2, 0x1c34c3);
-     colorPalette.setColorRange(0x746464, 0xccccaa);
+colorPalette.setColorRange(0xff0000, 0xffffff);
+colorPalette.setColorRange(0xc3c3c2, 0x1c34c3);
+colorPalette.setColorRange(0x746464, 0xccccaa);
 ```
 **public void resetColor();**
 
@@ -31,7 +31,7 @@ Method reset the color on the coloring view. The color value of the coloring vie
 
 For Example:
 ```java
-     colorPalette.resetColor();
+colorPalette.resetColor();
 ```
 
 **void setViewForColoring(View coloringView)**
@@ -40,7 +40,7 @@ Method sets the coloring view whose background color will be changed. Throws a I
 
 For Example:
 ```java
-     colorPalette.setViewForColoring(coloringView); // coloring view can be any view
+colorPalette.setViewForColoring(coloringView); // coloring view can be any view
 ```
 
 **void setViewForColoring(View coloringView, int startColor, int endColor)**
@@ -49,7 +49,7 @@ Method that sets the view and range of the colors. Throws InvalidViewException i
 
 For Example:
 ```java
-     colorPalette.setViewForColoring(coloringView, #564543, #ff0000); // coloring view can be any view
+colorPalette.setViewForColoring(coloringView, #564543, #ff0000); // coloring view can be any view
 ```
 
 **void setActionView(View actionView)**
@@ -58,7 +58,7 @@ Sets the ActionView for the coloringView. This is optional. If the action view i
 
 For Example:
 ```java
-     colorPalette.setActionView(btnView); // action view for the coloring view
+colorPalette.setActionView(btnView); // action view for the coloring view
 ```
 
 **void setColorValueText(TextView colorValueTextView)**
@@ -67,7 +67,7 @@ Sets the textview to display the value of the current color on the coloring view
 
 For Example:
 ```java
-     colorPalette.setColorValueText(mTextviewColorValue); // TextView that is displays the value of the current color
+colorPalette.setColorValueText(mTextviewColorValue); // TextView that is displays the value of the current color
 ```
  
 # Configuring the Application to use the Library 
