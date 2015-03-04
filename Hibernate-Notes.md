@@ -12,11 +12,11 @@ There are two main files in Hibernate:
 
 hibernate.cfg.xml:
 
-hibernate.connection.driver_class - JDBC driver class, that is used to connect to the database server
-hibernate.connection.url -  JDBC URL
-hibernate.connection.username	database user name
-hibernate.connection.password	database user password
-hibernate.connection.pool_size	maximum number of pooled connections
+# hibernate.connection.driver_class - JDBC driver class, that is used to connect to the database server
+# hibernate.connection.url -  JDBC URL
+# hibernate.connection.username	database user name
+# hibernate.connection.password	database user password
+# hibernate.connection.pool_size	maximum number of pooled connections
 
 these are the main properties: more properties can be found at 
 http://docs.jboss.org/hibernate/core/3.3/reference/en/html/session-configuration.html
